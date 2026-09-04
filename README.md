@@ -17,4 +17,6 @@ My favorite projects that have made their way onto my GitHub:
 
 My blog is now up at [https://sethmueller.page](https://sethmueller.page)! (I need to update this more than I do)
 
+Check me out on [ShaderToy](https://www.shadertoy.com/user/sustachio) as well!
+
 I hope you have a good day today! ^_^

@@ -8,15 +8,15 @@ I mostly just use GitHub for uploading projects if they need to be shared or wor
 
 My favorite projects that have made their way onto my GitHub:
 
-- [Physical animated map of Germany](https://github.com/sustachio/GermanyAnimatedMap/tree/main) - This was a craft project for a German competition which used 235 LEDs on a custom PCB to show an animated map of territorial expansion in Germany, complete with an animated timeline and color key. An in-depth blog post can be found [here](https://sethmueller.page/post/animated-led-map-of-territorial-expansion-in-the-modern-day-german-region-road-trip-).
 - [FPGA RISC-V Processor](https://github.com/sustachio/riscv-processor/tree/main) - Fully capable of running C code compiled by standard toolchains! Complete with custom VGA, memory, and PS/2 keyboard interfaces.
+- [Physical animated map of Germany](https://github.com/sustachio/GermanyAnimatedMap/tree/main) - This was a craft project for a German competition which used 235 LEDs on a custom PCB to show an animated map of territorial expansion in Germany, complete with an animated timeline and color key. An in-depth blog post can be found [here](https://sethmueller.page/post/animated-led-map-of-territorial-expansion-in-the-modern-day-german-region-road-trip-).
 - [Logisim Processor and programming language](https://github.com/sustachio/reduced-reduced-instruction-set-computer-and-compiler) - 32 bit processor with a custom ISA in the logic simulation software `Logisim`. I needed some code to run on it and had always wanted to write a compiler so I wrote a very simple object oriented language that could compile down to the custom ISA (I will admit the language design was not the most well thought out but it was still good fun).
 - [My blog site](https://github.com/sustachio/blog) - See link below, doesn't get updated all that often but I do enjoy the style I choose and writing here every now and then.
 
 ---
 
-My blog is now up at [https://sethmueller.page](https://sethmueller.page)! (I need to update this more than I do)
+My blog is now up at [https://sethmueller.page](https://sethmueller.page)!
 
 Check me out on [ShaderToy](https://www.shadertoy.com/user/sustachio) as well!
 
-I hope you have a good day today! ^_^
+I hope you have a good day today! ^_^ You are amazing!

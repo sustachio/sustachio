@@ -2,7 +2,7 @@
 
 I enjoy making things for the fun of it! Big into programming, ham radio, and electronics as hobbies.
 
-[![Top Langs](https://github-stats-extended.vercel.app/api/top-langs/?username=sustachio&layout=compact&theme=tokyonight&hide=shaderlab,stata,vhdl&exclude_repo=vim)](https://github.com/anuraghazra/github-readme-stats)
+[![Top Langs](https://github-stats-extended.vercel.app/api/top-langs/?username=sustachio&layout=compact&theme=tokyonight&hide=shaderlab,stata,vhdl&exclude_repo=vim,3dModeling)](https://github.com/anuraghazra/github-readme-stats)
 
 I mostly just use GitHub for uploading projects if they need to be shared or worked on across multiple computers.
 

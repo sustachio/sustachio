@@ -14,8 +14,6 @@ My favorite projects that have made their way onto my GitHub:
 - [Logisim Processor and programming language](https://github.com/sustachio/reduced-reduced-instruction-set-computer-and-compiler) - 32 bit processor with a custom ISA in the logic simulation software `Logisim`. I needed some code to run on it and had always wanted to write a compiler so I wrote a very simple object oriented language that could compile down to the custom ISA (I will admit the language design was not the most well thought out but it was still good fun)
 - [My blog site](https://github.com/sustachio/blog) - See link below, doesn't get updated all that often but I do enjoy the style I choose and writing here every now and then
 
-I enjoy writing code by hand as it is a mere hobby of mine and I am not bound by time constraints. Someday I'll have to move on but for now I'll keep on having fun with it.
-
 ---
 
 My blog is now up at [https://sethmueller.page](https://sethmueller.page)!

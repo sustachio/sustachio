@@ -22,4 +22,6 @@ My blog is now up at [https://sethmueller.page](https://sethmueller.page)!
 
 Check me out on [ShaderToy](https://www.shadertoy.com/user/sustachio) as well!
 
+PFP is official art of Badeline from Celeste, currently playing through it. Great game!
+
 I hope you have a good day today! ^_^ You are amazing!
